@@ -139,7 +139,7 @@ INSERT INTO exemplaire (id_exemplaire, id_edition, id_agence, code_barres, statu
 
 -- ----------------------------------------------------------------------------
 -- Réservations
---   Oeuvre 5 (Seigneur) : 1 (Paul) puis 2 (Camille)
+--   Oeuvre 5 (Seigneur) : 1 (Paul) puis 2 (Alexis)
 --   Oeuvre 3 (Harry Potter) : même date/heure -> départage par id : 3 (Lucas) avant 4 (Emma)
 --   5 = annulée, 6 = expirée, 7 = honorée (correspond à l'emprunt 9) : ne bloquent pas la file
 -- ----------------------------------------------------------------------------
